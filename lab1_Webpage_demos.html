@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors Demo</title>
+  <style>
+    /* 1. Universal Selector */
+    * {
+      font-family: Arial, sans-serif;
+      margin: 10px;
+    }
+
+    /* 2. Element Selector */
+    h1 {
+      color: darkblue;
+      text-align: center;
+    }
+
+    p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    /* 3. Class Selector */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* 4. ID Selector */
+    #main-heading {
+      font-size: 28px;
+      text-transform: uppercase;
+      border-bottom: 2px solid black;
+      paddi
+    }
+
+    /* 5. Attribute Selector */
+    a[target="_blank"] {
+      color: green;
+      text-decoration: underline;
+    }
+
+    /* 6. Pseudo-class Selector */
+    li:hover {
+      background-color: #eee;
+      cursor: pointer;
+    }
+
+    a:visited {
+      color: purple;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="main-heading">CSS Selectors Demonstration</h1>
+
+  <!-- Element Selector -->
+  <p>This is paragraph <strong>About element </strong>.</p>
+
+  <!-- Class Selector -->
+  <p class="highlight">This text uses a <strong>Class Selector</strong> to highlight content.</p>
+
+  <!-- ID Selector -->
+  <p id="unique-paragraph">This paragraph has a unique style using an <strong>ID Selector</strong>.</p>
+
+  <!-- Attribute Selector -->
+  <a href="https://example.com" target="_blank">Visit further information</a>
+
+  <!-- Pseudo-class Selector -->
+  <ul>
+    <li> this list item</li>
+    <li> Over to you!</li>
+    <li>makes me change color</li>
+  </ul>
+
+</body>
+</html>
